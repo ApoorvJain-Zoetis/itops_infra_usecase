@@ -1,0 +1,58 @@
+{
+  "name": "itops_diag_lenovo_restoration_tool",
+  "description": "Classify Lenovo XCC, SSH, console, DNS, and ping evidence against the ordered node-down restoration decision table and return a structured recommendation.",
+  "toolType": "CODE_EXECUTION",
+  "toolSpecificConfig": "{}",
+  "agenticProps": {
+    "status": "COMPLETED",
+    "image": "images/agents_avatars/robo9-bk.png",
+    "codeLocation": "",
+    "deployUrl": null,
+    "exposedDeployUrl": null,
+    "inputParameters": null,
+    "outputParameters": null,
+    "mode": "PC",
+    "framework": null,
+    "customFrameworkSubtype": null,
+    "programmingLanguage": "python",
+    "llm": {
+      "name": null,
+      "description": null,
+      "config": null,
+      "domain": null,
+      "isPrivate": null,
+      "isLocked": null
+    },
+    "knowledgeBases": [],
+    "tag": {
+      "name": null,
+      "description": null,
+      "domain": {
+        "name": null,
+        "description": null
+      }
+    },
+    "guardrails": [],
+    "domain": {
+      "name": "Platform Core",
+      "description": "It is for Platform Core Entities"
+    },
+    "prompt": {
+      "name": null,
+      "description": null,
+      "domain": {
+        "name": null,
+        "description": null
+      },
+      "tag": null,
+      "partialType": null,
+      "partial": false,
+      "isPrivate": null,
+      "isLocked": null,
+      "stage": null
+    },
+    "isPrivate": false,
+    "isLocked": true,
+    "stage": "Lab"
+  }
+}
