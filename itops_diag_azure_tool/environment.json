@@ -1,0 +1,15 @@
+{
+  "selectedEnvironment": "https://topaz-fabric-playground.aws.ad.idemo-ppc.com",
+  "configuration": {
+    "environment": [
+      {
+        "backend_url": "https://topaz-fabric-playground.aws.ad.idemo-ppc.com/backend/api",
+        "keycloak_url": "https://topaz-fabric-playground.aws.ad.idemo-ppc.com/auth",
+        "keycloak_realm": "test",
+        "keycloak_client_id": "web-app",
+        "enable_auth": true,
+        "python_service_url": "https://topaz-fabric-playground.aws.ad.idemo-ppc.com/new-agent-builder"
+      }
+    ]
+  }
+}
